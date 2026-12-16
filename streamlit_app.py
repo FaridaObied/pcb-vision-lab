@@ -11,7 +11,7 @@ import streamlit as st
 # ---------------------------------------------------------
 # CONFIGURATION
 # ---------------------------------------------------------
-PROJECT_DIR = Path("/content/pcb_vision_lab")
+PROJECT_DIR = Path(__file__).resolve().parent
 MODELS_DIR = PROJECT_DIR / "models"
 
 sys.path.insert(0, str(PROJECT_DIR))
